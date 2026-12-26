@@ -1,14 +1,14 @@
 {
   "name": "superar-bot",
   "version": "1.0.0",
-  "description": "Bot WhatsApp SUPERAR déployé sur Render.com avec GhostGPT.",
+  "description": "Bot WhatsApp SUPERAR deployé sur Render.com avec GhostGPT.",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
   "dependencies": {
-    "whatsapp-web.js": "^1.26.4", 
+    "whatsapp-web.js": "^1.26.4",
     "dotenv": "^16.3.1",
-    "qrcode-terminal": "^0.12.0" # Utile pour afficher le QR dans la console si besoin, ou via un module HTTP simple futur.
+    "qrcode-terminal": "^0.12.0"
   }
 }
