@@ -1,4 +1,17 @@
 const { Client, LocalAuth } = require('whatsapp-web.js');
+// ...
+        client = new Client({ 
+            authStrategy: new LocalAuth(), 
+            puppeteer: { 
+                headless: "new", 
+                args: ['--no-sandbox', '--disable-setuid-sandbox'], 
+                // Exécutable par défaut cherché : 'puppeteer' -> souvent manquant sur Linux cloud.
+                executablePath: process.env.PUPPETEER_EXECUTABLE_PATH || '/usr/bin/chromium-browser', // Fallback vers Chromium standard si variable absente
+                scanDelayMs: 3000,
+                qrTimeoutMs: 15000
+            }, 
+ 
+const { Client, LocalAuth } = require('whatsapp-web.js');
 const fs = require('fs').promises; // Pour sauvegarder les sessions si besoin
 require('dotenv').config();
 
